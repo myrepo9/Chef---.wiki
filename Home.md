@@ -1,1 +1,1 @@
-Welcome to the Chef--- wiki!
+Welcome to the Chef
